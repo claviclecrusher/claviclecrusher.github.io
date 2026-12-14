@@ -81,3 +81,5 @@ footer {
   .profile { flex-direction: column; text-align: center; }
   .row { flex-direction: column; gap: 0; }
 }
+
+.pubs .title a { color: inherit; }
