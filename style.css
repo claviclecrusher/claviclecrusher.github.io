@@ -85,3 +85,5 @@ footer {
 .pubs .title a { color: inherit; }
 .links a { color: inherit; }
 .note { color: var(--muted); font-size: 0.7rem; margin: 0 0 12px; }
+.emails { margin: 0 0 4px; }
+.emails a { color: inherit; }
