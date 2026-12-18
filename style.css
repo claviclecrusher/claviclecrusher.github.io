@@ -88,3 +88,4 @@ footer {
 .emails { margin: 0 0 4px; }
 .emails a { color: inherit; }
 .item .authors { color: var(--muted); }
+.recog { font-style: italic; color: var(--muted); font-size: 0.9rem; }
