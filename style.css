@@ -89,3 +89,5 @@ footer {
 .emails a { color: inherit; }
 .item .authors { color: var(--muted); }
 .recog { font-style: italic; color: var(--muted); font-size: 0.9rem; }
+#awards .row { margin-bottom: 6px; }
+.award-paper { color: var(--muted); font-size: 0.9rem; }
