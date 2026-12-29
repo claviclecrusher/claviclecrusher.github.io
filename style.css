@@ -82,7 +82,7 @@ footer {
   .row { flex-direction: column; gap: 0; }
 }
 
-.pubs .title a { color: inherit; }
+.pubs a { color: inherit; }
 .links a { color: inherit; }
 .note { color: var(--muted); font-size: 0.7rem; margin: 0 0 12px; }
 .emails { margin: 0 0 4px; }
